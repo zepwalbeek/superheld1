@@ -1,0 +1,153 @@
+/* style.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f3f4f6;
+  color: #222;
+  line-height: 1.7;
+}
+
+/* HEADER */
+header {
+  background-color: #111827;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  position: relative;
+}
+
+.logo {
+  width: 65px;
+  position: absolute;
+  top: 15px;
+  left: 20px;
+}
+
+header h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.8rem;
+  color: #60a5fa;
+}
+
+/* MAIN */
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 30px;
+}
+
+.intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom: 60px;
+  flex-wrap: wrap;
+}
+
+.intro-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.intro-text h2 {
+  color: #2563eb;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.intro-text h3 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.intro-text p {
+  margin-bottom: 15px;
+}
+
+.quote {
+  font-style: italic;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+.intro-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.intro-image img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.info-block {
+  background-color: white;
+  padding: 30px;
+  border-radius: 14px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.info-block h2 {
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+.info-block ul {
+  padding-left: 20px;
+}
+
+.info-block li {
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+  background-color: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+  .intro {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .logo {
+    width: 50px;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 500px) {
+  main {
+    padding: 40px 20px;
+  }
+
+  .intro-text h2 {
+    font-size: 1.6rem;
+  }
+
+  .intro-image img {
+    max-width: 250px;
+  }
+}
+
+
